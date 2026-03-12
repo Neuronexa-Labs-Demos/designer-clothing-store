@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="ATELÍER — Immerse yourself in the world of high-end fashion and haute couture. Discover our luxury collections, meticulously crafted with artisan precision.">
+    <meta name="keywords" content="designer clothing, haute couture, luxury fashion, ready-to-wear, boutique">
+    <title>ATELÍER — Designer Clothing & Haute Couture</title>
+
+    <!-- Fonts: Cormorant Garamond for headings, Inter for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Particle Canvas Background -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-text">ATELÍER</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#collections" class="nav-link">Collections</a></li>
+                <li><a href="#atelier" class="nav-link">The Atelier</a></li>
+                <li><a href="#gallery" class="nav-link">Lookbook</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#appointment" class="nav-cta">Book Appointment</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <ul class="mobile-nav-links">
+            <li><a href="#home" class="mobile-link">Home</a></li>
+            <li><a href="#collections" class="mobile-link">Collections</a></li>
+            <li><a href="#atelier" class="mobile-link">The Atelier</a></li>
+            <li><a href="#gallery" class="mobile-link">Lookbook</a></li>
+        </ul>
+        <a href="#appointment" class="mobile-cta">Book Appointment</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="images/hero-bg.png" alt="Haute couture model in gold gown" class="hero-bg-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge" data-animate>
+                <span class="badge-dot"></span>
+                <span>Haute Couture & Ready-to-Wear</span>
+            </div>
+            <h1 class="hero-title" data-animate>
+                <span class="title-line">Elegance</span>
+                <span class="title-line title-gold">Redefined.</span>
+            </h1>
+            <p class="hero-subtitle" data-animate>Experience the pinnacle of luxury fashion. Where timeless design meets
+                master craftsmanship in every stitch.</p>
+            <div class="hero-actions" data-animate>
+                <a href="#collections" class="btn btn-primary">
+                    <span>Explore Collections</span>
+                </a>
+                <a href="#appointment" class="btn btn-outline">
+                    <span>Private Viewing</span>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Discover</span>
+        </div>
+    </section>
+
+    <!-- Brand Story Section -->
+    <section class="brand-story" id="story">
+        <div class="container">
+            <div class="story-grid">
+                <div class="story-image-wrap" data-animate>
+                    <img src="images/brand-story.png" alt="Artisan tailoring" class="story-img">
+                    <div class="img-border"></div>
+                </div>
+                <div class="story-content" data-animate>
+                    <span class="section-tag">Our Heritage</span>
+                    <h2 class="section-title">The Art of <span class="text-gold">Sartorial</span> Excellence</h2>
+                    <p class="section-desc">For over two decades, ATELÍER has been synonymous with uncompromising
+                        quality and sophisticated design. Every garment is a testament to our dedication to the craft,
+                        blending classical tailoring techniques with avant-garde aesthetics.</p>
+                    <p class="section-desc">We believe that true luxury lies in the details—the flawless drape of silk,
+                        the intricate embroidery applied by hand, and the perfect silhouette that empowers the wearer.
+                    </p>
+                    <a href="#atelier" class="text-link">Discover our process &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section class="collections-section" id="collections">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-tag">Curated Edits</span>
+                <h2 class="section-title">Iconic <span class="text-gold">Collections</span></h2>
+                <p class="section-desc">Explore our meticulously designed lines, from extravagant runway pieces to
+                    sophisticated everyday wear.</p>
+            </div>
+
+            <div class="collections-grid">
+                <!-- Card 1 -->
+                <div class="collection-card" data-animate>
+                    <div class="card-img-wrap">
+                        <img src="images/collection-couture.png" alt="Haute Couture" class="card-img">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Haute Couture</h3>
+                        <p class="card-desc">Masterpieces of imagination and handcraft, designed for life's most
+                            extraordinary moments.</p>
+                        <a href="#appointment" class="card-link">Inquire &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="collection-card" data-animate>
+                    <div class="card-img-wrap">
+                        <img src="images/collection-readytowear.png" alt="Ready to Wear" class="card-img">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Ready-to-Wear</h3>
+                        <p class="card-desc">Elevated essentials and statement pieces that bring luxury to your everyday
+                            wardrobe.</p>
+                        <a href="#appointment" class="card-link">View Lookbook &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="collection-card" data-animate>
+                    <div class="card-img-wrap">
+                        <img src="images/collection-bridal.png" alt="Bridal" class="card-img">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Bridal</h3>
+                        <p class="card-desc">Ethereal gowns crafted with delicate silks and intricate lacework for your
+                            special day.</p>
+                        <a href="#appointment" class="card-link">Bridal Consultation &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="collection-card" data-animate>
+                    <div class="card-img-wrap">
+                        <img src="images/collection-accessories.png" alt="Accessories" class="card-img">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Accessories</h3>
+                        <p class="card-desc">The perfect finishing touches, featuring premium leather goods and fine
+                            jewelry.</p>
+                        <a href="#appointment" class="card-link">Discover &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-content">
+                <div class="stat-item" data-animate>
+                    <div class="stat-num" data-count="350">0</div>
+                    <div class="stat-label">Hours per Couture Piece</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item" data-animate>
+                    <div class="stat-num" data-count="15">0</div>
+                    <div class="stat-label">Master Artisans</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item" data-animate>
+                    <div class="stat-num" data-count="24">0</div>
+                    <div class="stat-label">Years of Heritage</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Atelier Process Section -->
+    <section class="atelier-section" id="atelier">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-tag">The Philosophy</span>
+                <h2 class="section-title">Inside the <span class="text-gold">Atelier</span></h2>
+                <p class="section-desc">A glimpse into our creative sanctuary, where raw materials are transformed into
+                    wearable art.</p>
+            </div>
+
+            <div class="process-grid">
+                <div class="process-step" data-animate>
+                    <div class="step-num">01</div>
+                    <h3 class="step-title">Conception</h3>
+                    <p class="step-desc">Inspired by architecture and nature, our designs begin as charcoal sketches on
+                        textured paper, iterating until the silhouette is perfect.</p>
+                </div>
+                <div class="process-step" data-animate>
+                    <div class="step-num">02</div>
+                    <h3 class="step-title">Fabrication</h3>
+                    <p class="step-desc">We source only the finest textiles from heritage mills across Italy and
+                        France—silks, cashmeres, and bespoke jacquards.</p>
+                </div>
+                <div class="process-step" data-animate>
+                    <div class="step-num">03</div>
+                    <h3 class="step-title">Construction</h3>
+                    <p class="step-desc">Each garment is constructed using traditional haute couture techniques, with
+                        structural elements often hand-stitched for longevity.</p>
+                </div>
+                <div class="process-step" data-animate>
+                    <div class="step-num">04</div>
+                    <h3 class="step-title">Refinement</h3>
+                    <p class="step-desc">The final stage involves rigorous fittings and hand-applied embellishments,
+                        ensuring the piece flatters the wearer flawlessly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials / Press -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="testimonials-slider" data-animate>
+                <div class="quote-icon">"</div>
+                <div class="testimonial-content">
+                    <p class="quote-text">ATELÍER has redefined modern glamour. Their latest collection is a
+                        breathtaking study in proportion and texture, cementing their status as a visionary house.</p>
+                    <div class="quote-author">
+                        <span class="author-name">Vogue International</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Section -->
+    <section class="appointment-section" id="appointment">
+        <div class="container">
+            <div class="appointment-card" data-animate>
+                <div class="appointment-info">
+                    <span class="section-tag">Bespoke Experience</span>
+                    <h2 class="section-title">Book a <span class="text-gold">Consultation</span></h2>
+                    <p class="appointment-desc">Step into our sanctuary for a personalized styling session, bespoke
+                        fitting, or private viewing of our latest collections.</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-label">Boutique</span>
+                            <span class="contact-val">15 Avenue Montaigne, Paris</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Contact</span>
+                            <span class="contact-val">+33 1 40 50 60 70</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Hours</span>
+                            <span class="contact-val">Mon - Sat, 10:00 - 19:00 (By Appointment)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="appointment-form-wrap">
+                    <form class="appointment-form" id="lead-form">
+                        <div class="form-group">
+                            <input type="text" id="name" class="form-input" placeholder=" " required>
+                            <label for="name" class="form-label">Full Name</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" class="form-input" placeholder=" " required>
+                            <label for="email" class="form-label">Email Address</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" class="form-input" placeholder=" " required>
+                            <label for="phone" class="form-label">Phone Number</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <select id="service" class="form-input" required>
+                                <option value="" disabled selected></option>
+                                <option value="couture">Bespoke Couture Fitting</option>
+                                <option value="bridal">Bridal Consultation</option>
+                                <option value="styling">Personal Styling Session</option>
+                                <option value="viewing">Private Collection Viewing</option>
+                            </select>
+                            <label for="service" class="form-label">Service of Interest</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Request Appointment</button>
+                    </form>
+
+                    <div class="form-success" id="form-success">
+                        <h3 class="text-gold">Request Received</h3>
+                        <p>Our concierge will contact you shortly to confirm your appointment time.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h2>ATELÍER</h2>
+                    <p>Elevating the art of fashion through uncompromising craftsmanship and visionary design.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-col">
+                        <h4>Explore</h4>
+                        <a href="#collections">Collections</a>
+                        <a href="#atelier">The Atelier</a>
+                        <a href="#gallery">Lookbook</a>
+                    </div>
+                    <div class="link-col">
+                        <h4>Client Care</h4>
+                        <a href="#">Shipping & Returns</a>
+                        <a href="#">Garment Care</a>
+                        <a href="#">Size Guide</a>
+                    </div>
+                    <div class="link-col">
+                        <h4>Connect</h4>
+                        <a href="#">Instagram</a>
+                        <a href="#">Pinterest</a>
+                        <a href="#">Vogue Runway</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ATELÍER Paris. All rights reserved. | Developed by <a href="https://neuronexalabs.com"
+                        target="_blank" style="color: var(--clr-gold);">Neuronexa Labs</a></p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
